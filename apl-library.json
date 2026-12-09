@@ -1,20 +1,20 @@
 {
-  "name": "langchain_text_splitters",
-  "package": "langchain-text-splitters",
-  "version": "1.0.0",
-  "title": "مكتبة langchain_text_splitters — مكتبة langchain_text_splitters للغة APL للغة APL",
-  "description": "مكتبة langchain_text_splitters للغة APL. كلمات عربية للغة APL تلف حزمة langchain_text_splitters.",
-  "entry": "langchain_text_splitters_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "langchain-text-splitters"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "langchain_text_splitters"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-langchain_text_splitters"
+ "name": "langchain_text_splitters",
+ "package": "langchain-text-splitters",
+ "version": "1.0.0",
+ "title": "مكتبة langchain_text_splitters للغة APL",
+ "description": "مكتبة langchain_text_splitters للغة APL. كلمات عربية للغة APL تلف حزمة langchain_text_splitters.",
+ "entry": "langchain_text_splitters_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "langchain-text-splitters"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "langchain_text_splitters"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-langchain_text_splitters"
 }
